@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+        <!-- Lidhja me databazen -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/weatherLady?useSSL=false&amp;serverTimezone=UTC</property>
+        <!-- parametri useSSL (secure socket layer) perdoret per te thene qe lidhja me databazen nuk duhet ta perdori ate
+        shmang gabimet qe mund te ndodhin kur nje lidhje ssl nuk eshte konfiguruar.
+        serverTimezone -> percakton zonen e kohes per serverin e databazes, UTC ( universal time coordinated ) -->
+
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Sergio01090404@</property>
+
+        <!-- dialektin e hibernate -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        <!-- Shfaqja e Mesazheve nga hibernate -->
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- perditesim i skemes se databazes -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <!-- mappimi i klasave -->
+        <mapping class=""/>
+
+
+    </session-factory>
+</hibernate-configuration>
